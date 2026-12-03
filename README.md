@@ -81,6 +81,12 @@ Taught in rounds by agents (AI question writers, a jury of models, a wizard mode
 security agent. Built with Claude Code as an AI pair-programming partner.
 `Python` `FastAPI` `Next.js` `TypeScript` `Google Gemini` `AI Agents` `LLM` `DuckDB` `scikit-learn` `MILP` `Cloudflare` `Railway`
 
+### ⚽ [WFC Analytics – Women's Football Performance Intelligence](https://github.com/ThanosPaidoulias/wfc-analytics-showcase)
+Streamlit platform for women's football on StatsBomb open data: WSL, Frauen-Bundesliga and Liga F 2023/24 (504 matches, 971 players,
+~1.26M events). Season analysis and single-match deep dives with ~55 metrics per player per match (per 90), radars against position
+averages, involvement trends, pitch maps, heatmaps, passing networks and xG shot maps.
+`Python` `Streamlit` `Plotly` `mplsoccer` `StatsBomb` `Sports Analytics` `Women's Football`
+
 ### ⚽ [SocceRapp – Football Scouting Dashboard](https://thanospaidoulias.shinyapps.io/soccerapp/)
 Interactive R Shiny application for scouting football players, comparing metrics, calculating similarity scores, and identifying top performers. Built on MSc thesis findings.
 `R` `Shiny` `Sports Analytics` `Data Visualization`
