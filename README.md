@@ -1,6 +1,6 @@
 # Hi, I'm Thanos Paidoulias 👋
 
-**Data Scientist** specializing in Marketing Analytics, Machine Learning, and Sports Analytics
+**Data Scientist** specializing in Marketing Analytics, Machine Learning, Sports Analytics and AI applications
 
 📍 Athens, Greece &nbsp;|&nbsp; 💼 [Nestlé – Global Marketing Analytics](https://www.nestle.com/) &nbsp;|&nbsp; 🎓 MSc Applied Statistics, AUEB
 
@@ -16,11 +16,40 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
+**AI & LLMs**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0b0f17?style=flat&logo=probot&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-e1062c?style=flat&logo=openai&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+
+**Data & Machine Learning**
+
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat&logo=microsoft&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+**Web, Apps & APIs**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+
 **Cloud & Platforms**
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
 ![OCI](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat&logo=oracle&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
 **Visualization**
 
@@ -42,6 +71,15 @@
 ---
 
 ## 📌 Featured Projects
+
+### ⚽ [Backroom AI – the AI scouting staff for your club](https://backroomai.org) &nbsp;·&nbsp; [showcase](https://github.com/ThanosPaidoulias/backroom-ai)
+A live football recruitment and tactics platform with an AI club staff: ask in plain football language and get answers built on
+**157,706 players and 9,522 clubs** — club fit for *your* club, realistic targets, squad weaknesses, best XI in every formation, and
+transfer-window plans from a mixed-integer optimiser. Seven specialist AI agents on Google Gemini, chosen per question by a point
+system and an AI dispatcher to keep cost low; rules answer precise questions for free; every answer checked against the data.
+Taught in rounds by agents (AI question writers, a jury of models, a wizard model) and tested by an examiner and an undercover
+security agent. Built with Claude Code as an AI pair-programming partner.
+`Python` `FastAPI` `Next.js` `TypeScript` `Google Gemini` `AI Agents` `LLM` `DuckDB` `scikit-learn` `MILP` `Cloudflare` `Railway`
 
 ### ⚽ [SocceRapp – Football Scouting Dashboard](https://thanospaidoulias.shinyapps.io/soccerapp/)
 Interactive R Shiny application for scouting football players, comparing metrics, calculating similarity scores, and identifying top performers. Built on MSc thesis findings.
