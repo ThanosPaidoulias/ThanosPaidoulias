@@ -87,12 +87,16 @@ Streamlit platform for women's football on StatsBomb open data: WSL, Frauen-Bund
 averages, involvement trends, pitch maps, heatmaps, passing networks and xG shot maps.
 `Python` `Streamlit` `Plotly` `mplsoccer` `StatsBomb` `Sports Analytics` `Women's Football`
 
-### ⚽ [SocceRapp – Football Scouting Dashboard](https://thanospaidoulias.shinyapps.io/soccerapp/)
-Interactive R Shiny application for scouting football players, comparing metrics, calculating similarity scores, and identifying top performers. Built on MSc thesis findings.
-`R` `Shiny` `Sports Analytics` `Data Visualization`
+### ⚽ [SocceRapp – Football Scouting Dashboard](https://thanospaidoulias.shinyapps.io/soccerapp/) &nbsp;·&nbsp; [showcase](https://github.com/ThanosPaidoulias/soccerapp)
+Live R Shiny scouting app built on my MSc thesis, on Wyscout open event data for the big five leagues (2017/18): filter the market by
+role, physique, value and a thesis-based performance rating, compare two players on radars, find similar players with a similarity
+score, build a best XI by league and formation, and see who performs consistently.
+`R` `Shiny` `Plotly` `Event Data` `Clustering` `Player Similarity` `Sports Analytics`
 
-### 📊 [EPL Transfers Dashboard (2010–2020)](https://public.tableau.com/app/profile/athanasios.paidoulias/viz/EPL_Transfers_Past_Decade/EPL_TRANSFERS_2010_20)
-Interactive Tableau dashboard capturing a decade of transfer activity in the English Premier League, visualizing spending trends, club comparisons, and market dynamics from 2010 to 2020.
+### 📊 [EPL Transfers Unveiled (2010–2020)](https://public.tableau.com/app/profile/athanasios.paidoulias/viz/EPL_Transfers_Past_Decade/EPL_TRANSFERS_2010_20) &nbsp;·&nbsp; [showcase](https://github.com/ThanosPaidoulias/epl-transfers-dashboard)
+Interactive Tableau dashboard of a decade of Premier League transfers and their influence on the table: spending against final
+position, net balances, each club's share of the market, source countries and the biggest deals, season by season. Spending grew
+2.6× and the cost per transfer 2.5× between 2010-11 and 2019-20.
 `Tableau` `Data Visualization` `Sports Analytics` `Football`
 
 ### 🏦 [Bank Customer Churn Prediction](https://github.com/ThanosPaidoulias/bank-customer-churn-prediction)
