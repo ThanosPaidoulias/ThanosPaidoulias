@@ -1,6 +1,6 @@
 # Hi, I'm Thanos Paidoulias 👋
 
-**Data Scientist** specializing in Marketing Analytics, Machine Learning, Sports Analytics and AI applications
+**Data Scientist** | Marketing Analytics · ML · Sports Analytics | Python · R · SQL
 
 📍 Athens, Greece &nbsp;|&nbsp; 💼 [Nestlé – Global Marketing Analytics](https://www.nestle.com/) &nbsp;|&nbsp; 🎓 MSc Applied Statistics, AUEB
 
