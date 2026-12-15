@@ -14,6 +14,7 @@
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 **AI & LLMs**
@@ -22,6 +23,8 @@
 ![AI Agents](https://img.shields.io/badge/AI_Agents-0b0f17?style=flat&logo=probot&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-e1062c?style=flat&logo=openai&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-191919?style=flat&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 
 **Data & Machine Learning**
 
@@ -41,6 +44,9 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat&logo=googlechrome&logoColor=white)
 
 **Cloud & Platforms**
 
@@ -80,6 +86,15 @@ system and an AI dispatcher to keep cost low; rules answer precise questions for
 Taught in rounds by agents (AI question writers, a jury of models, a wizard model) and tested by an examiner and an undercover
 security agent. Built with Claude Code as an AI pair-programming partner.
 `Python` `FastAPI` `Next.js` `TypeScript` `Google Gemini` `AI Agents` `LLM` `DuckDB` `scikit-learn` `MILP` `Cloudflare` `Railway`
+
+### ✉️ [WeRegretToInformYou – AI career coach and job-application assistant](https://github.com/ThanosPaidoulias/WeRegretToInformYou-showcase) &nbsp;·&nbsp; *work in progress*
+A local-first AI assistant for job seekers: it finds jobs, scores each one by your interest and your realistic chances, writes a
+truthful CV and cover letter tailored to the ad (15 layouts, each read back by machine to check applicant-tracking systems read it),
+fills the application form in your own browser through a Chrome extension, tracks replies from your job mail, and shows which
+applications actually get answers. An AI career coach remembers the whole conversation and updates your profile. Layered LLM use
+(cheap model for reading, stronger for writing, cost tracked per job); truth only, data stays on your computer. About 1,300 automated
+tests, including browser tests with accessibility checks, on every change. Designed and directed by me, built with Claude Code.
+`Python` `FastAPI` `React` `TypeScript` `Chrome Extension` `Playwright` `LLM` `Gemini` `Claude` `OpenAI` `AI Agents` `SQLite`
 
 ### ⚽ [WFC Analytics – Women's Football Performance Intelligence](https://womenfootballapp.streamlit.app/) &nbsp;·&nbsp; [showcase](https://github.com/ThanosPaidoulias/wfc-analytics-showcase)
 Live Streamlit platform for women's football on StatsBomb open data: WSL, Frauen-Bundesliga and Liga F 2023/24 (504 matches, 971 players,
